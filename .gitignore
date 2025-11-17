@@ -5,10 +5,12 @@ __pycache__/
 
 # C extensions
 *.so
+
 #files & folder
-.xlxs
-.json
-.pkl
+*.xlsx
+*.pkl
+*.pdf
+*.csv
 datafolder/
 
 # Distribution / packaging

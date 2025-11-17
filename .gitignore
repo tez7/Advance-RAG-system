@@ -11,6 +11,7 @@ __pycache__/
 *.pkl
 *.pdf
 *.csv
+*.json
 datafolder/
 
 # Distribution / packaging

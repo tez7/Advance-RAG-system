@@ -5,6 +5,11 @@ __pycache__/
 
 # C extensions
 *.so
+#files & folder
+.xlxs
+.json
+.pkl
+datafolder/
 
 # Distribution / packaging
 .Python
@@ -138,6 +143,8 @@ celerybeat.pid
 .env
 .envrc
 .venv
+.myenv
+myenv/
 env/
 venv/
 ENV/
